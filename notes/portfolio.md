@@ -16,7 +16,8 @@
 - **Certificate:** [CS50AI Certificate](https://cs50.harvard.edu/certificates/22b0fd5d-af08-4b46-8fa5-c9a584e94d8e)
 
 ## Phase 3: Data Science ✅ (5 December 2026 to 15 December 2026)
-- **Resources used:** NumPy "absolute basics for beginners", Kaggle Learn: Pandas
-- **Key things learned so far:** NumPy arrays, indexing, broadcasting, DataFrames and Series, `loc` and `iloc`, `groupby`, handling missing values, merging tables
+- **Resources used:** NumPy "absolute basics for beginners", Kaggle Learn: Pandas, Data Cleaning and Data Visualization
+- **Key things learned:** NumPy arrays, indexing, broadcasting, DataFrames and Series, `loc` and `iloc`, `groupby`, merging tables, handling missing values, scaling and normalization, parsing dates, character encodings, cleaning inconsistent text, and charts with seaborn (line, bar, heatmap, scatter, histogram, KDE)
+
 - **Code:** [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice)
 - **Next:** a first project of my own
