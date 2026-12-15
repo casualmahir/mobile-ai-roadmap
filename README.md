@@ -7,7 +7,7 @@ My self-built, mobile-first learning roadmap from Python basics to deep learning
 - [x] Python fundamentals: A Byte of Python, YouTube course
 - [x] CS50P (see [CS50P-Codes](https://github.com/casualmahir/CS50P-Codes))
 - [x] CS50AI
-- [ ] Data Science: NumPy, pandas, data cleaning and visualization
+- [x] Data Science: NumPy, pandas, data cleaning and visualization (see [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice))
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] LLMs and agentic AI
