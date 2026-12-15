@@ -15,7 +15,7 @@
 - **Projects done:** twelve course projects, including Tic-Tac-Toe, Minesweeper, PageRank, Heredity, Crossword, Shopping, Traffic and a language parser (code not published, per CS50's academic honesty policy)
 - **Certificate:** [CS50AI Certificate](https://cs50.harvard.edu/certificates/22b0fd5d-af08-4b46-8fa5-c9a584e94d8e)
 
-## Phase 3: Data Science (in progress, started 5 December 2026)
+## Phase 3: Data Science ✅ (5 December 2026 to 15 December 2026)
 - **Resources used:** NumPy "absolute basics for beginners", Kaggle Learn: Pandas
 - **Key things learned so far:** NumPy arrays, indexing, broadcasting, DataFrames and Series, `loc` and `iloc`, `groupby`, handling missing values, merging tables
 - **Code:** [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice)
