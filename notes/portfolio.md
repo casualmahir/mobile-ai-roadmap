@@ -21,7 +21,7 @@
 - **Code:** [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice)
 - **Next:** my first data project (Phase 4)
 
-Phase 4: First Data Project ✅ (17 December 2026 to 18 December 2026)
+## Phase 4: First Data Project ✅ (17 December 2026 to 18 December 2026)
 - **Project:** How did retail prices of rice, lentils, palm oil and wheat flour change in Bangladesh between 2010 and 2023, and which was the most volatile?
 - **Resources used:** WFP Bangladesh food prices dataset on Kaggle (CC0), pandas, seaborn, Kaggle notebooks
 - **Key things learned:** reading a messy real dataset (an extra row of codes that turned every column into text), finding and handling data errors, noticing that the data changes completely in July 2020 and analysing the two periods separately, fixed market panels per commodity, sensitivity testing, measuring volatility, and writing honest limitations
