@@ -27,4 +27,11 @@
 - **Key things learned:** reading a messy real dataset (an extra row of codes that turned every column into text), finding and handling data errors, noticing that the data changes completely in July 2020 and analysing the two periods separately, fixed market panels per commodity, sensitivity testing, measuring volatility, and writing honest limitations
 - **Main result:** after mid-2020 wheat flour, lentils and palm oil rose sharply while rice stayed steady, and palm oil became the most volatile
 - **Code:** [Bangladesh-Food-Prices-Analysis](https://github.com/casualmahir/Bangladesh-Food-Prices-Analysis)
-- **Next:** machine learning with scikit-learn (Kaggle Intro to Machine Learning)
+- **Next:** Kaggle Intro to Machine Learning (Phase 5)
+
+## Phase 5: Intro to Machine Learning ✅ (18 December 2026 to 19 December 2026)
+- **Resources used:** Kaggle Learn: Intro to Machine Learning, scikit-learn, pandas
+- **Key things learned:** choosing a target and features, decision trees, splitting data into training and validation sets, mean absolute error, underfitting and overfitting, tuning tree size, random forests, and submitting predictions to a Kaggle competition
+- **Result:** the random forest cut validation error from 29,653 to 21,857, and my Housing Prices Competition submission scored 20,987 (mean absolute error)
+- **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
+- **Next:** Kaggle Intermediate Machine Learning
