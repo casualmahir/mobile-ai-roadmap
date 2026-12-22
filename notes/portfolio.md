@@ -40,6 +40,6 @@
 
 - **Resources used:** Kaggle Learn: Intermediate Machine Learning, scikit-learn, XGBoost, pandas
 - **Key things learned:** handling missing values, encoding categorical variables, pipelines, cross-validation, gradient boosting with XGBoost, and spotting data leakage
-- **Result:** compared imputation, encoding, pipeline and boosting approaches on the Iowa housing data; tuned XGBoost reached a validation error of FILL IN (default: 18,162)
+- **Result:** compared imputation, encoding, pipeline and boosting approaches on the Iowa housing data; tuned XGBoost reached a validation error of 17,224 (default: 18,162)
 - **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
 - **Next:** Kaggle Feature Engineering
