@@ -34,4 +34,12 @@
 - **Key things learned:** choosing a target and features, decision trees, splitting data into training and validation sets, mean absolute error, underfitting and overfitting, tuning tree size, random forests, and submitting predictions to a Kaggle competition
 - **Result:** the random forest cut validation error from 29,653 to 21,857, and my Housing Prices Competition submission scored 20,987 (mean absolute error)
 - **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
-- **Next:** Kaggle Intermediate Machine Learning
+- **Next:** Kaggle Intermediate Machine Learning (Phase 6)
+
+Phase 6: Intermediate Machine Learning ✅ (finished 22 December 2026)
+
+- **Resources used:** Kaggle Learn: Intermediate Machine Learning, scikit-learn, XGBoost, pandas
+- **Key things learned:** handling missing values, encoding categorical variables, pipelines, cross-validation, gradient boosting with XGBoost, and spotting data leakage
+- **Result:** compared imputation, encoding, pipeline and boosting approaches on the Iowa housing data; tuned XGBoost reached a validation error of FILL IN (default: 18,162)
+- **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
+- **Next:** Kaggle Feature Engineering
