@@ -10,6 +10,7 @@ My self-built, mobile-first learning roadmap from Python basics to deep learning
 - [x] Data Science: NumPy, pandas, data cleaning and visualization (see [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice))
 - [x] First data project: Bangladesh food prices (see [Bangladesh-Food-Prices-Analysis](https://github.com/casualmahir/Bangladesh-Food-Prices-Analysis))
 - [x] Intro to Machine Learning (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
+- [x] Intermediate Machine Learning (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] LLMs and agentic AI
