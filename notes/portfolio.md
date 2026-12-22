@@ -36,7 +36,7 @@
 - **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
 - **Next:** Kaggle Intermediate Machine Learning (Phase 6)
 
-Phase 6: Intermediate Machine Learning ✅ (finished 22 December 2026)
+## Phase 6: Intermediate Machine Learning ✅ (finished 22 December 2026)
 
 - **Resources used:** Kaggle Learn: Intermediate Machine Learning, scikit-learn, XGBoost, pandas
 - **Key things learned:** handling missing values, encoding categorical variables, pipelines, cross-validation, gradient boosting with XGBoost, and spotting data leakage
