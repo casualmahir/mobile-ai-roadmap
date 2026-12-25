@@ -11,6 +11,7 @@ My self-built, mobile-first learning roadmap from Python basics to deep learning
 - [x] First data project: Bangladesh food prices (see [Bangladesh-Food-Prices-Analysis](https://github.com/casualmahir/Bangladesh-Food-Prices-Analysis))
 - [x] Intro to Machine Learning (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
 - [x] Intermediate Machine Learning (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
+- [x] Feature Engineering (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] LLMs and agentic AI
