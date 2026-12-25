@@ -42,4 +42,21 @@
 - **Key things learned:** handling missing values, encoding categorical variables, pipelines, cross-validation, gradient boosting with XGBoost, and spotting data leakage
 - **Result:** compared imputation, encoding, pipeline and boosting approaches on the Iowa housing data; tuned XGBoost reached a validation error of 17,224 (default: 18,162)
 - **Code:** [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice)
-- **Next:** Kaggle Feature Engineering
+- **Next:** Kaggle Feature Engineering (Phase 7)
+
+## Phase 7: Feature Engineering ✅ (finished 25 December 2026)
+
+**Resources:** Kaggle Learn, Feature Engineering (5 lessons with exercises)
+
+**Key things learned:**
+- Mutual information to rank features and plots to spot interactions
+- Creating features: ratios, sums, counts, one-hot interactions, grouped transforms
+- K-means cluster labels and centroid-distance features
+- PCA: reading loadings, using components as features, spotting outliers
+- Target encoding (M-estimate) and why the encoder needs its own held-out data
+
+**Result:** Cross-validated RMSLE improved from 0.1434 (baseline) to 0.1382 with cluster-distance features. Target encoding gave no gain, and an overfitting demo scored 0.0375 on a useless feature.
+
+**Code:** [feature-engineering/](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice/tree/main/feature-engineering)
+
+**Next:** Kaggle Intro to SQL
