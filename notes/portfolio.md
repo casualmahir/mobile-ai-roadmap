@@ -76,9 +76,8 @@
 
 **Code:** [intro-to-sql/](https://github.com/casualmahir/Kaggle-Data-Science-Practice/tree/main/intro-to-sql)
 
-**Next:** my first end-to-end machine learning project— Dhaka rent prediction ✅ (Phase 8)
-
-## project: Dhaka Apartment Rent Prediction ✅ (finished 28 December 2026)
+**Next:** my first end-to-end machine learning project— Dhaka rent prediction (Phase 9)
+## Phase 9: Dhaka Apartment Rent Prediction ✅ (finished 28 December 2026)
 
 **Goal:** Predict the monthly rent of a Dhaka apartment from its neighbourhood, size, bedrooms and bathrooms.
 
