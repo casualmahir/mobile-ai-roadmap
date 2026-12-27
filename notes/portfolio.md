@@ -59,4 +59,21 @@
 
 **Code:** [feature-engineering/](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice/tree/main/feature-engineering)
 
-**Next:** Kaggle Intro to SQL
+**Next:** Kaggle Intro to SQL (Phase 8)
+
+## Phase 8: Intro to SQL ✅ (finished 27 December 2026)
+
+**Resources:** Kaggle Learn, Intro to SQL (6 lessons with exercises, BigQuery)
+
+**Key things learned:**
+- SELECT, FROM, WHERE and text search with LIKE
+- GROUP BY, HAVING, COUNT and AVG for summaries
+- ORDER BY, aliases (AS) and CTEs (WITH)
+- INNER JOIN across tables
+- Keeping queries safe with a bytes-billed limit
+
+**Result:** Answered real questions on public datasets, for example the busiest and slowest taxi hours in Chicago and which countries spend the most on education.
+
+**Code:** [intro-to-sql/](https://github.com/casualmahir/Kaggle-Data-Science-Practice/tree/main/intro-to-sql)
+
+**Next:** Project 2 (an end-to-end project)
