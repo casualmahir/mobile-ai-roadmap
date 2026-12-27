@@ -76,4 +76,28 @@
 
 **Code:** [intro-to-sql/](https://github.com/casualmahir/Kaggle-Data-Science-Practice/tree/main/intro-to-sql)
 
-**Next:** Project 2 (an end-to-end project)
+**Next:** my first end-to-end machine learning project— Dhaka rent prediction ✅ (Phase 8)
+
+## project: Dhaka Apartment Rent Prediction ✅ (finished 28 December 2026)
+
+**Goal:** Predict the monthly rent of a Dhaka apartment from its neighbourhood, size, bedrooms and bathrooms.
+
+**Data:** Kaggle "House Rent in Dhaka City" by taeefnajib (28,800 listings from bproperty.com, CC BY-NC 4.0, so learning and portfolio use only).
+
+**What I did:**
+- Cleaned text prices and areas into numbers and extracted neighbourhoods from the location text.
+- Removed 13,541 exact duplicates and 2 likely typos, leaving 15,257 rows.
+- Compared a neighbourhood-median baseline with XGBoost and a random forest, using cross-validation and a locked test set.
+- Checked where the gain came from and how the model behaves on sub-areas it has never seen.
+
+**Result:** Typical error 9.5% (3,276 taka) on the test set, against 21.1% for the baseline. 82% of test listings were predicted within 20% of the real rent. On unseen sub-areas the error rises to about 14.7%.
+
+**Key things learned:**
+- Duplicate rows can fake a good score, so they must be removed before splitting.
+- An idea that sounds good needs a score check: my extra features did not help.
+- My guess about where the gain came from was partly wrong, and testing showed it.
+- Report an honest range (about 10% for known areas, about 15% for new ones), not one flattering number.
+
+**Code:** [Dhaka-Rent-Prediction](https://github.com/casualmahir/Dhaka-Rent-Prediction)
+
+**Next:** the next Machine Learning phase of the roadmap.
