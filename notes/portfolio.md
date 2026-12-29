@@ -99,4 +99,12 @@
 
 **Code:** [Dhaka-Rent-Prediction](https://github.com/casualmahir/Dhaka-Rent-Prediction)
 
-**Next:** the next Machine Learning phase of the roadmap.
+**Next:** Kaggle Machine Learning Explainability (Phase 10)
+
+## Phase 10: Kaggle Machine Learning Explainability ✅ (finished 29 December 2026)
+
+- Completed all 4 exercises: permutation importance, partial dependence plots, SHAP values and advanced uses of SHAP values.
+- Applied it to my own project: the Dhaka rent notebook now has a "What drives rent?" section. Size matters most (about 6,000 taka of error when shuffled), then location (sub-area and neighbourhood). Bedrooms and bathrooms add little once size is known.
+- Lesson: a model should be explainable, and importance numbers show what the model uses, not what causes rent.
+
+Next: ML theory block, then Project 3 (classification)ppp
