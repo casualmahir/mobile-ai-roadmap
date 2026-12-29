@@ -14,6 +14,7 @@ My self-built, mobile-first learning roadmap from Python basics to deep learning
 - [x] Feature Engineering (see [Kaggle-Machine-Learning-Practice](https://github.com/casualmahir/Kaggle-Machine-Learning-Practice))
 - [x] Intro to SQL (see [Kaggle-Data-Science-Practice](https://github.com/casualmahir/Kaggle-Data-Science-Practice))
 - [x] Project 2: Dhaka apartment rent prediction (see [Dhaka-Rent-Prediction](https://github.com/casualmahir/Dhaka-Rent-Prediction))
+- [x] Kaggle: Machine Learning Explainability
 - [ ] Machine Learning
 - [ ] Deep Learning
 - [ ] LLMs and agentic AI
