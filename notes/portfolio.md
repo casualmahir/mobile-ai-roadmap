@@ -107,4 +107,4 @@
 - Applied it to my own project: the Dhaka rent notebook now has a "What drives rent?" section. Size matters most (about 6,000 taka of error when shuffled), then location (sub-area and neighbourhood). Bedrooms and bathrooms add little once size is known.
 - Lesson: a model should be explainable, and importance numbers show what the model uses, not what causes rent.
 
-Next: ML theory block, then Project 3 (classification)ppp
+Next: ML theory block, then Project 3 (classification)
